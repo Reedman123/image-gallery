@@ -3,6 +3,9 @@ body {
     color: #352208;
     font-family: "Forum", serif;
 }
+h1 {
+    text-align: center;
+}
 div {
     display: flex;
     justify-content: center;
@@ -15,6 +18,9 @@ figure {
     border: 5px solid #352208;
     border-radius: 5px;
     width: 250px;
+}
+figure img {
+    border-bottom: 5px solid #352208;
 }
 figcaption {
     margin: 5px;
