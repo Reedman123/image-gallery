@@ -5,6 +5,7 @@ body {
 }
 h1 {
     text-align: center;
+    color: #352208;
 }
 main {
     display: flex;
@@ -18,6 +19,9 @@ figure {
     border: 5px solid #352208;
     border-radius: 5px;
     width: 250px;
+    padding: 0px;
+    margin: 25px;
+    box-shadow: 3px 3px 3px #352208;
 }
 figure img {
     border-bottom: 5px solid #352208;
